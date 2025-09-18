@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="68fc624d-2a28-4012-b7b2-432ba6a61f5e" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CompilerWorkspaceConfiguration">
+    <option name="MAKE_PROJECT_ON_SAVE" value="true" />
+    <option name="PARALLEL_COMPILATION" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/main/java/pages/CartPage.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="downloadAnnotationsAutomatically" value="true" />
+        <option name="downloadDocsAutomatically" value="true" />
+        <option name="downloadSourcesAutomatically" value="true" />
+        <option name="workspaceImportForciblyTurnedOn" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="2xRx569a84mf7eCKdZH1DTQVbdp" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showMembers" value="true" />
+    <option name="showVisibilityIcons" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.GettingLinkURL.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: Checkout.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: cart.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: login.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: services.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Book the appointment with single service.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Hit the checkout url and logged In.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Hit the checkout url.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Landing on Service listing page.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Navigate to cart page.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Navigate to checkout page and book the Appointment with multi service.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Navigate to checkout page and book the Appointment with single service.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Navigate to checkout page and book the Appointment.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Redirection to the service listing page from service details page.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Select the calendar and availability time.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Select the service and navigate to service details page (1).executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: Select the service and navigate to service details page.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.fwrunner.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.runner.executor&quot;: &quot;Run&quot;,
+    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.UI_Account [clean].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/UI_CR_Automation/FortWorth&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.build.tools.auto.reload&quot;: &quot;ALL&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\UI_CR_Automation\FortWorth" />
+      <recent name="E:\UI_CR_Automation\FortWorth\src\test\resources\features" />
+      <recent name="E:\UI_Account\src\test\resources\Drivers" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\UI_CR_Automation\FortWorth\src\test\resources" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="pages" />
+      <recent name="stepdefinitions" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="fwrunner" type="JUnit" factoryName="JUnit">
+      <module name="UI_Account" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="21" />
+      <option name="PACKAGE_NAME" value="runners" />
+      <option name="MAIN_CLASS_NAME" value="runners.fwrunner" />
+      <option name="METHOD_NAME" value="" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="68fc624d-2a28-4012-b7b2-432ba6a61f5e" name="Changes" comment="" />
+      <created>1747914505124</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1747914505124</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/UI_Account$runner.ic" NAME="runner Coverage Results" MODIFIED="1749735365180" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+    <SUITE FILE_PATH="coverage/UI_Account$Scenario__Select_the_calendar_and_availability_time.ic" NAME="Scenario: Select the calendar and availability time Coverage Results" MODIFIED="1749737306859" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>io.cucumber.core.cli.*</FILTER>
+    </SUITE>
+  </component>
+</project>
